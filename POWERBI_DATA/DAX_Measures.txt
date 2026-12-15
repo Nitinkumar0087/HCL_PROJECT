@@ -1,0 +1,37 @@
+-- Power BI DAX measures for the Sales Performance Dashboard
+-- Suggested source: Oracle view vw_sales_detail OR imported sales_clean.csv.
+-- If importing the flat view, use the exact column names shown below.
+
+Total Sales = SUM(vw_sales_detail[Sales])
+
+Total Profit = SUM(vw_sales_detail[Profit])
+
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0) * 100
+
+Total Orders = DISTINCTCOUNT(vw_sales_detail[Transaction_ID])
+
+Total Customers = DISTINCTCOUNT(vw_sales_detail[Customer_ID])
+
+Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
+
+Total Quantity = SUM(vw_sales_detail[Quantity])
+
+Returned Transactions =
+CALCULATE(
+    DISTINCTCOUNT(vw_sales_detail[Transaction_ID]),
+    vw_sales_detail[Returned] = "Yes"
+)
+
+Return Rate % = DIVIDE([Returned Transactions], [Total Orders], 0) * 100
+
+Average Customer Rating = AVERAGE(vw_sales_detail[Customer_Rating])
+
+-- Suggested Top 10 Products visual:
+-- Axis: vw_sales_detail[Product_Name]
+-- Values: [Total Sales]
+-- Visual filter: Product_Name -> Top N -> 10 -> By value [Total Sales] -> Apply filter.
+-- Sort the visual by [Total Sales] descending.
+
+-- Suggested monthly trend:
+-- Axis: vw_sales_detail[Year_Month] (sort chronologically)
+-- Values: [Total Sales] and [Total Profit]
