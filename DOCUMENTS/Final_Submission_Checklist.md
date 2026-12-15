@@ -1,0 +1,13 @@
+# Final Submission Checklist
+- [ ] Review the problem statement and KPI definitions.
+- [ ] Run the Python cleaning script and confirm the cleaned output.
+- [ ] Generate star-schema dimension and fact tables.
+- [ ] Run Oracle DDL and data-load scripts successfully.
+- [ ] Run data-quality, KPI, window-function and reconciliation SQL.
+- [ ] Build and save `powerbi/Sales_Performance_Dashboard.pbix` in Power BI Desktop.
+- [ ] Confirm at least 5 KPI cards and at least 3 working slicers.
+- [ ] Verify Top 10 products and monthly sales trend.
+- [ ] Confirm CSV, Oracle and Power BI total sales reconcile within 0.1%.
+- [ ] Add a dashboard screenshot.
+- [ ] Push the project folder to GitHub and add the repository URL.
+- [ ] Record and add a short demo video.
