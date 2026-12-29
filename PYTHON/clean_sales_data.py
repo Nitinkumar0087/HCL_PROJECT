@@ -6,7 +6,7 @@ Input : data/raw/retail_customer_sales_dataset.csv   (never modified)
 Output: data/clean/sales_clean.csv
         docs/data_quality_report.md   (before/after log of every rule) 
 
-Run   : python python/clean_sales_data.py   (from the project root folder) 
+Run   : python python/clean_sales_data.py    (from the project root folder) 
 """
 import re
 from pathlib import Path
