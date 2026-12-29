@@ -11,7 +11,7 @@ Run   : python python/clean_sales_data.py   (from the project root folder)
 import re
 from pathlib import Path 
 
-import numpy as np
+import numpy as np 
 import pandas as pd
 
 BASE = Path(__file__).resolve().parent.parent
