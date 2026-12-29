@@ -9,7 +9,7 @@ Output: data/clean/sales_clean.csv
 Run   : python python/clean_sales_data.py   (from the project root folder)
 """
 import re
-from pathlib import Path
+from pathlib import Path 
 
 import numpy as np
 import pandas as pd
