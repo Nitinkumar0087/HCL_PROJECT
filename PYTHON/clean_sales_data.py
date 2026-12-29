@@ -20,7 +20,7 @@ CLEAN_DIR = BASE / "data" / "clean"
 DOCS_DIR = BASE / "docs"
 CLEAN_DIR.mkdir(parents=True, exist_ok=True)
 DOCS_DIR.mkdir(parents=True, exist_ok=True)
-
+ 
 log = []  # every cleaning rule is recorded here -> data-quality report
 
 
