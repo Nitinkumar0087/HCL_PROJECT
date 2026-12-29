@@ -1,7 +1,7 @@
  '  
 Project 1 - Sales Performance Dashboard 
 Step 1: Data cleaning (pandas)
-  
+ 
 Input : data/raw/retail_customer_sales_dataset.csv   (never modified)  
 Output: data/clean/sales_clean.csv  
         docs/data_quality_report.md   (before/after log of every rule) 
