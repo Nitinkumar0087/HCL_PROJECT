@@ -12,7 +12,7 @@ import re
 from pathlib import Path 
 
 import numpy as np
-import pandas as pd 
+import pandas as pd  
 
 BASE = Path(__file__).resolve().parent.parent
 RAW = BASE / "data" / "raw" / "retail_customer_sales_dataset.csv"
